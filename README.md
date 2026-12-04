@@ -1,8 +1,8 @@
 # The World in One Day — Friday 4 December 2026
 
-![bounty](https://make.fun/badge/news-image-20261204.svg)
-![rank](https://make.fun/badge/news-image-20261204/vjmunggahari-ui/news-image-20261204-ono10/rank.svg)
-![reward](https://make.fun/badge/news-image-20261204/vjmunggahari-ui/news-image-20261204-ono10/reward.svg)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/vjmunggahari-ui/news-image-20261204-ono10/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/vjmunggahari-ui/news-image-20261204-ono10/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 One image that sums up the world's news of **Friday 4 December 2026**:
 44 stories, 9 regions, 12 drawn scenes, a UTC timeline and a KPI strip.
